@@ -1,0 +1,60 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Testing cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+evaluation_run.txt
+api_live_report.txt
+
+# Database backups
+*.dump
+*.bak
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Temporary files
+*.tmp
+*.temp
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Evaluation reports
+evaluation/reports/*
+!evaluation/reports/latest_summary.json
+
+# Development and regression reports
+langgraph_live_report.txt
+langgraph_multiple_live_report.txt
+live_sql_correction_report.txt
+phase7_regression_report.txt
+pipeline_live_report.txt
+regression_report.txt

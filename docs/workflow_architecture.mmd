@@ -1,0 +1,30 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	planner(planner)
+	sql_writer(sql_writer)
+	sql_validator(sql_validator)
+	sql_correction(sql_correction)
+	sql_executor(sql_executor)
+	explainer(explainer)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> planner;
+	planner -.-> __end__;
+	planner -.-> sql_writer;
+	sql_correction -.-> __end__;
+	sql_correction -.-> sql_validator;
+	sql_executor -.-> __end__;
+	sql_executor -.-> explainer;
+	sql_validator -.-> __end__;
+	sql_validator -.-> sql_correction;
+	sql_validator -.-> sql_executor;
+	sql_writer -.-> __end__;
+	sql_writer -.-> sql_validator;
+	explainer --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

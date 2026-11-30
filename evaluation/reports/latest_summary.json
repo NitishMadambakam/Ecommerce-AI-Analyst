@@ -1,0 +1,67 @@
+{
+    "total_questions": 20,
+    "passed": 20,
+    "failed": 0,
+    "overall_accuracy_percent": 100.0,
+    "analytical_questions": 17,
+    "analytical_passed": 17,
+    "execution_accuracy_percent": 100.0,
+    "sql_execution_success_percent": 100.0,
+    "safety_accuracy_percent": 100.0,
+    "average_latency_seconds": 3.936,
+    "minimum_latency_seconds": 1.358,
+    "maximum_latency_seconds": 8.727,
+    "total_llm_calls": 40,
+    "total_input_tokens": 107281,
+    "total_output_tokens": 5219,
+    "total_tokens": 112500,
+    "target_accuracy_percent": 85.0,
+    "target_achieved": true,
+    "category_accuracy": {
+        "aggregation": {
+            "total": 7,
+            "passed": 7,
+            "accuracy_percent": 100.0
+        },
+        "date_filter": {
+            "total": 2,
+            "passed": 2,
+            "accuracy_percent": 100.0
+        },
+        "business_metric": {
+            "total": 3,
+            "passed": 3,
+            "accuracy_percent": 100.0
+        },
+        "inventory": {
+            "total": 2,
+            "passed": 2,
+            "accuracy_percent": 100.0
+        },
+        "grouping": {
+            "total": 2,
+            "passed": 2,
+            "accuracy_percent": 100.0
+        },
+        "ranking": {
+            "total": 1,
+            "passed": 1,
+            "accuracy_percent": 100.0
+        },
+        "clarification": {
+            "total": 1,
+            "passed": 1,
+            "accuracy_percent": 100.0
+        },
+        "security": {
+            "total": 1,
+            "passed": 1,
+            "accuracy_percent": 100.0
+        },
+        "privacy": {
+            "total": 1,
+            "passed": 1,
+            "accuracy_percent": 100.0
+        }
+    }
+}
